@@ -1,3 +1,39 @@
 [gd_scene format=3 uid="uid://c1bcdqqncs3x4"]
 
+[ext_resource type="Texture2D" uid="uid://c8bqd0ap3wpfg" path="res://assets/Swamp.png" id="1_3hls8"]
+[ext_resource type="Texture2D" uid="uid://dd7a8v3vupwfe" path="res://assets/Shrek.png" id="2_hbghi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sik88"]
+size = Vector2(3141.5, 115)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gqpgd"]
+size = Vector2(80, 119)
+
 [node name="level1" type="Node2D" unique_id=1667583582]
+
+[node name="Land" type="StaticBody2D" parent="." unique_id=385896658]
+
+[node name="Sprite2D" type="Sprite2D" parent="Land" unique_id=799676304]
+position = Vector2(960, -188)
+scale = Vector2(4, 4)
+texture = ExtResource("1_3hls8")
+
+[node name="CollisionPolygon2D" type="CollisionShape2D" parent="Land" unique_id=1630118250]
+position = Vector2(994, 381)
+shape = SubResource("RectangleShape2D_sik88")
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1070201147]
+position = Vector2(0, 250)
+
+[node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=326520877]
+limit_left = -576
+limit_bottom = 325
+position_smoothing_enabled = true
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=509447160]
+scale = Vector2(3, 3)
+texture = ExtResource("2_hbghi")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1624430511]
+position = Vector2(-1, 0.5)
+shape = SubResource("RectangleShape2D_gqpgd")
