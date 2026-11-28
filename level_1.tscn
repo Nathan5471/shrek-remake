@@ -2,9 +2,13 @@
 
 [ext_resource type="Texture2D" uid="uid://c8bqd0ap3wpfg" path="res://assets/Swamp.png" id="1_3hls8"]
 [ext_resource type="Texture2D" uid="uid://dd7a8v3vupwfe" path="res://assets/Shrek.png" id="2_hbghi"]
+[ext_resource type="Script" uid="uid://dv2tg42o14g54" path="res://scripts/playerMovement.gd" id="2_hn12h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sik88"]
 size = Vector2(3141.5, 115)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_i4brd"]
+size = Vector2(45, 653.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gqpgd"]
 size = Vector2(80, 119)
@@ -18,12 +22,17 @@ position = Vector2(960, -188)
 scale = Vector2(4, 4)
 texture = ExtResource("1_3hls8")
 
-[node name="CollisionPolygon2D" type="CollisionShape2D" parent="Land" unique_id=1630118250]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Land" unique_id=1630118250]
 position = Vector2(994, 381)
 shape = SubResource("RectangleShape2D_sik88")
 
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Land" unique_id=619023161]
+position = Vector2(-597.5, 0.75)
+shape = SubResource("RectangleShape2D_i4brd")
+
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1070201147]
 position = Vector2(0, 250)
+script = ExtResource("2_hn12h")
 
 [node name="Camera2D" type="Camera2D" parent="CharacterBody2D" unique_id=326520877]
 limit_left = -576
