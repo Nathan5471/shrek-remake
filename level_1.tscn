@@ -6,13 +6,31 @@
 [ext_resource type="Script" uid="uid://dv2tg42o14g54" path="res://scripts/playerMovement.gd" id="2_hn12h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sik88"]
-size = Vector2(3072.75, 115)
+size = Vector2(3072.75, 120.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_i4brd"]
 size = Vector2(45, 653.5)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_iu80w"]
 size = Vector2(253, 112.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ihjqa"]
+size = Vector2(275, 153)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nfn53"]
+size = Vector2(454.5, 98.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mqfm0"]
+size = Vector2(439.5, 133.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ihfcg"]
+size = Vector2(347, 65)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ovnmf"]
+size = Vector2(128, 33)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8ltil"]
+size = Vector2(104, 48)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gqpgd"]
 size = Vector2(80, 119)
@@ -36,7 +54,7 @@ scale = Vector2(4, 4)
 texture = ExtResource("1_3hls8")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Land" unique_id=1630118250]
-position = Vector2(959.625, 316)
+position = Vector2(959.625, 313.25)
 shape = SubResource("RectangleShape2D_sik88")
 
 [node name="CollisionShape2D2" type="CollisionShape2D" parent="Land" unique_id=619023161]
@@ -50,6 +68,36 @@ shape = SubResource("RectangleShape2D_i4brd")
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="Land" unique_id=242998247]
 position = Vector2(2369.5, 201.75)
 shape = SubResource("RectangleShape2D_iu80w")
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="Land" unique_id=1697637825]
+position = Vector2(621.5, 177)
+shape = SubResource("RectangleShape2D_ihjqa")
+one_way_collision = true
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="Land" unique_id=1328684201]
+position = Vector2(983.75, 57.75)
+shape = SubResource("RectangleShape2D_nfn53")
+one_way_collision = true
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="Land" unique_id=2025811096]
+position = Vector2(2276.25, 62.25)
+shape = SubResource("RectangleShape2D_mqfm0")
+one_way_collision = true
+
+[node name="CollisionShape2D8" type="CollisionShape2D" parent="Land" unique_id=1815259935]
+position = Vector2(-401.5, -27.5)
+shape = SubResource("RectangleShape2D_ihfcg")
+one_way_collision = true
+
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="Land" unique_id=64562492]
+position = Vector2(-164, -11.5)
+shape = SubResource("RectangleShape2D_ovnmf")
+one_way_collision = true
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="Land" unique_id=1004639136]
+position = Vector2(-64, 60)
+shape = SubResource("RectangleShape2D_8ltil")
+one_way_collision = true
 
 [node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1070201147]
 position = Vector2(0, 180)
