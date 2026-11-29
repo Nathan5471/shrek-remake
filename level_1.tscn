@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://c8bqd0ap3wpfg" path="res://assets/Swamp.png" id="1_3hls8"]
 [ext_resource type="Texture2D" uid="uid://dghxht7ausehw" path="res://assets/Swamp Background.png" id="1_ihfcg"]
 [ext_resource type="PackedScene" uid="uid://de5jixxd6xd3e" path="res://player.tscn" id="3_hn12h"]
+[ext_resource type="Script" uid="uid://bi4yqh0fhbsnm" path="res://scripts/portal.gd" id="3_ihfcg"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sik88"]
 size = Vector2(3072.75, 120.5)
@@ -30,6 +31,9 @@ size = Vector2(104, 48)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pah34"]
 size = Vector2(155, 49)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hn12h"]
+size = Vector2(78, 15)
 
 [node name="level1" type="Node2D" unique_id=1667583582]
 
@@ -101,5 +105,15 @@ position = Vector2(1157.5, -23.5)
 shape = SubResource("RectangleShape2D_pah34")
 one_way_collision = true
 
+[node name="Log" type="Area2D" parent="." unique_id=4802004]
+position = Vector2(963, -208.5)
+script = ExtResource("3_ihfcg")
+nextLevelScene = "res://level_2.tscn"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Log" unique_id=700916735]
+shape = SubResource("RectangleShape2D_hn12h")
+
 [node name="Player" parent="." unique_id=149479902 instance=ExtResource("3_hn12h")]
 position = Vector2(0, 180)
+
+[connection signal="body_entered" from="Log" to="Log" method="_on_body_entered"]

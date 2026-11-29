@@ -140,7 +140,7 @@ animations = [{
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gqpgd"]
 size = Vector2(80, 119)
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=149479902]
+[node name="Player" type="CharacterBody2D" unique_id=149479902]
 script = ExtResource("1_hqtel")
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1979387851]
