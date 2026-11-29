@@ -1,0 +1,83 @@
+[gd_scene format=3 uid="uid://drd57mhdtn7mn"]
+
+[ext_resource type="Texture2D" uid="uid://dx85c3ir7tfp0" path="res://assets/Underground.png" id="1_jg0dc"]
+[ext_resource type="PackedScene" uid="uid://de5jixxd6xd3e" path="res://player.tscn" id="2_nmjpi"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_nmjpi"]
+size = Vector2(3072.75, 98.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xdadj"]
+size = Vector2(45, 653.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1y8me"]
+size = Vector2(73.75, 147.25)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_n7ypv"]
+size = Vector2(328, 202.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7j8ne"]
+size = Vector2(496, 478)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ehv2h"]
+size = Vector2(304, 342)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_15wb7"]
+size = Vector2(327.5, 334)
+
+[node name="Level2" type="Node2D" unique_id=2010464007]
+
+[node name="Land" type="StaticBody2D" parent="." unique_id=201174438]
+
+[node name="Sprite2D" type="Sprite2D" parent="Land" unique_id=1573317361]
+position = Vector2(961, -8)
+scale = Vector2(4, 4)
+texture = ExtResource("1_jg0dc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Land" unique_id=296727095]
+position = Vector2(959.625, 373.25)
+shape = SubResource("RectangleShape2D_nmjpi")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Land" unique_id=1134593744]
+position = Vector2(-597.5, 0.75)
+shape = SubResource("RectangleShape2D_xdadj")
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="Land" unique_id=1235452065]
+position = Vector2(2519, -3)
+shape = SubResource("RectangleShape2D_xdadj")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="Land" unique_id=1606918284]
+position = Vector2(1222.875, 250.625)
+shape = SubResource("RectangleShape2D_1y8me")
+one_way_collision = true
+
+[node name="CollisionShape2D5" type="CollisionShape2D" parent="Land" unique_id=1231387186]
+position = Vector2(534, 222.25)
+shape = SubResource("RectangleShape2D_n7ypv")
+one_way_collision = true
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="Land" unique_id=1819027734]
+position = Vector2(2164, 85)
+shape = SubResource("RectangleShape2D_7j8ne")
+one_way_collision = true
+
+[node name="CollisionShape2D8" type="CollisionPolygon2D" parent="Land" unique_id=85258188]
+position = Vector2(-403, 43)
+polygon = PackedVector2Array(-173.5, 34.5, -173.5, 280.5, -10.5, 280.5, -54.5, 251.5, -121.5, 172.5)
+one_way_collision = true
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="Land" unique_id=654119943]
+position = Vector2(-109, 158)
+shape = SubResource("RectangleShape2D_ehv2h")
+one_way_collision = true
+
+[node name="CollisionShape2D11" type="CollisionShape2D" parent="Land" unique_id=620823190]
+position = Vector2(1422.25, 158)
+shape = SubResource("RectangleShape2D_15wb7")
+one_way_collision = true
+
+[node name="CollisionShape2D6" type="CollisionShape2D" parent="Land" unique_id=1964399958]
+position = Vector2(973, -411.125)
+shape = SubResource("RectangleShape2D_nmjpi")
+
+[node name="CharacterBody2D" parent="." unique_id=149479902 instance=ExtResource("2_nmjpi")]
+position = Vector2(225, 248)

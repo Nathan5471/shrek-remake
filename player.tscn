@@ -1,0 +1,160 @@
+[gd_scene format=3 uid="uid://de5jixxd6xd3e"]
+
+[ext_resource type="Script" uid="uid://dv2tg42o14g54" path="res://scripts/playerMovement.gd" id="1_hqtel"]
+[ext_resource type="Texture2D" uid="uid://day35hu4463dg" path="res://assets/Shrek Idle.png" id="2_sweqy"]
+[ext_resource type="Texture2D" uid="uid://cqf4e08cvpi6d" path="res://assets/Shrek Jump.png" id="3_2hs0m"]
+[ext_resource type="Texture2D" uid="uid://b7k5yvr68q8r3" path="res://assets/Shrek Walk.png" id="4_1jxqw"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rka8t"]
+atlas = ExtResource("2_sweqy")
+region = Rect2(0, 0, 31, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5hph3"]
+atlas = ExtResource("2_sweqy")
+region = Rect2(36, 0, 31, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_j7kpp"]
+atlas = ExtResource("2_sweqy")
+region = Rect2(72, 0, 31, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bjebc"]
+atlas = ExtResource("2_sweqy")
+region = Rect2(108, 0, 31, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ubhxj"]
+atlas = ExtResource("3_2hs0m")
+region = Rect2(0, 0, 34, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_65or1"]
+atlas = ExtResource("3_2hs0m")
+region = Rect2(34, 0, 34, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lhbbi"]
+atlas = ExtResource("3_2hs0m")
+region = Rect2(68, 0, 34, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5rr72"]
+atlas = ExtResource("4_1jxqw")
+region = Rect2(0, 0, 30, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gyffv"]
+atlas = ExtResource("4_1jxqw")
+region = Rect2(35, 0, 30, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1pe0h"]
+atlas = ExtResource("4_1jxqw")
+region = Rect2(70, 0, 33, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_27bay"]
+atlas = ExtResource("4_1jxqw")
+region = Rect2(108, 0, 30, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sof0w"]
+atlas = ExtResource("4_1jxqw")
+region = Rect2(143, 0, 30, 41)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ggavl"]
+atlas = ExtResource("4_1jxqw")
+region = Rect2(177, 0, 29, 41)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_hn12h"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rka8t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5hph3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_j7kpp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bjebc")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ubhxj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_65or1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lhbbi")
+}],
+"loop": 0,
+"name": &"Jump",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5rr72")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gyffv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1pe0h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_27bay")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sof0w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ggavl")
+}],
+"loop": 1,
+"name": &"Move",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5rr72")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gyffv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1pe0h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_27bay")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sof0w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ggavl")
+}],
+"loop": 1,
+"name": &"Run",
+"speed": 12.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gqpgd"]
+size = Vector2(80, 119)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=149479902]
+script = ExtResource("1_hqtel")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1979387851]
+limit_left = -576
+limit_top = -325
+limit_right = 2496
+limit_bottom = 325
+position_smoothing_enabled = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=658112563]
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_hn12h")
+animation = &"Move"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=186034071]
+position = Vector2(-1, 0.5)
+shape = SubResource("RectangleShape2D_gqpgd")
