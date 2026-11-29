@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://x470quop3s2d"]
+
+[ext_resource type="Texture2D" uid="uid://bu76kcfpksdnn" path="res://assets/Hunter Walk.png" id="1_h1phl"]
+[ext_resource type="Texture2D" uid="uid://dhjihq0dk5le" path="res://assets/Hunter Attack.png" id="1_hgowg"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ln42d"]
+atlas = ExtResource("1_hgowg")
+region = Rect2(0, 0, 34, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4nunf"]
+atlas = ExtResource("1_hgowg")
+region = Rect2(39, 0, 34, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vuorq"]
+atlas = ExtResource("1_hgowg")
+region = Rect2(77, 0, 34, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gur1f"]
+atlas = ExtResource("1_hgowg")
+region = Rect2(115, 0, 39, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_sx8dt"]
+atlas = ExtResource("1_hgowg")
+region = Rect2(159, 0, 39, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_oc4tt"]
+atlas = ExtResource("1_hgowg")
+region = Rect2(203, 0, 35, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hgowg"]
+atlas = ExtResource("1_h1phl")
+region = Rect2(0, 0, 35, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ink7b"]
+atlas = ExtResource("1_h1phl")
+region = Rect2(40, 0, 32, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h1phl"]
+atlas = ExtResource("1_h1phl")
+region = Rect2(77, 0, 35, 38)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ukqli"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ln42d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4nunf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vuorq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gur1f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_sx8dt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_oc4tt")
+}],
+"loop": 1,
+"name": &"Attack",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hgowg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ink7b")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h1phl")
+}],
+"loop": 1,
+"name": &"Move",
+"speed": 5.0
+}]
+
+[node name="Hunter" type="Node2D" unique_id=924062714]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=464217145]
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_ukqli")
+animation = &"Move"
+frame_progress = 0.4819779
