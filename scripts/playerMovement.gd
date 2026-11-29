@@ -2,7 +2,8 @@ extends CharacterBody2D
 
 
 const SPEED = 350.0
-const JUMP_VELOCITY = -500.0
+const RUN_MULTIPLIER = 1.3
+const JUMP_VELOCITY = -750.0
 
 
 func _physics_process(delta: float) -> void:
@@ -13,9 +14,10 @@ func _physics_process(delta: float) -> void:
 		velocity.y = JUMP_VELOCITY
 
 	var direction := Input.get_axis("moveLeft", "moveRight")
+	var runMultiplier = RUN_MULTIPLIER if Input.is_action_pressed("run") else 1
 	if direction:
-		velocity.x = direction * SPEED
+		velocity.x = direction * SPEED * runMultiplier
 	else:
-		velocity.x = move_toward(velocity.x, 0, SPEED)
+		velocity.x = move_toward(velocity.x, 0, SPEED * runMultiplier)
 
 	move_and_slide()
