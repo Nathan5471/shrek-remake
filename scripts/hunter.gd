@@ -23,6 +23,7 @@ func _physics_process(delta: float) -> void:
 			if attackTimer > ATTACK_TIME:
 				spriteAnimation.play("Attack")
 				attackTimer = 0.0
+				collider.takeDamage()
 			return
 
 	if currentDirection:

@@ -5,6 +5,7 @@ const SPEED = 350.0
 const RUN_MULTIPLIER = 1.3
 const JUMP_VELOCITY = -750.0
 @onready var spriteAnimation = $AnimatedSprite2D
+var health = 5
 var inAir = false
 
 func _physics_process(delta: float) -> void:
@@ -38,3 +39,8 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED * runMultiplier)
 
 	move_and_slide()
+
+func takeDamage():
+	health -= 1
+	if health == 0:
+		print("Dead")

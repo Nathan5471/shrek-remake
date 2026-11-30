@@ -90,7 +90,7 @@ script = ExtResource("1_ink7b")
 scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_ukqli")
 animation = &"Attack"
-frame_progress = 0.3846248
+frame_progress = 0.3730421
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1976675097]
 position = Vector2(-16.5, 2.5)
