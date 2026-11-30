@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://cq8xfl7reh8h3"]
 
 [ext_resource type="Texture2D" uid="uid://dlvdey5knlqa" path="res://assets/Screen.png" id="1_ots34"]
-[ext_resource type="Script" uid="uid://uv383r00f2tq" path="res://start.gd" id="1_qn1rc"]
+[ext_resource type="Script" uid="uid://uv383r00f2tq" path="res://scripts/start.gd" id="1_qn1rc"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ots34"]
 bg_color = Color(0.2901961, 0.21960784, 0.12941177, 1)

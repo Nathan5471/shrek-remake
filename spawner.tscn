@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://bdgblgxtstpc2"]
+
+[ext_resource type="Script" uid="uid://ga2dfgstqp30" path="res://scripts/spawner.gd" id="1_yp5lu"]
+[ext_resource type="PackedScene" uid="uid://x470quop3s2d" path="res://hunter.tscn" id="2_ttk4a"]
+
+[node name="Spawner" type="Node2D" unique_id=1708616154]
+script = ExtResource("1_yp5lu")
+hunterScene = ExtResource("2_ttk4a")
+
+[node name="Timer" type="Timer" parent="." unique_id=273193531]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
