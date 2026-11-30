@@ -1,7 +1,7 @@
 extends CharacterBody2D
 
 const SPEED = 400.0
-const ATTACK_TIME = 0.3
+const ATTACK_TIME = 0.5
 @onready var spriteAnimation = $AnimatedSprite2D
 @onready var rayCast = $RayCast2D
 var currentDirection: int = 1

@@ -116,18 +116,13 @@ nextLevelScene = "res://level_2.tscn"
 shape = SubResource("RectangleShape2D_hn12h")
 
 [node name="Player" parent="." unique_id=149479902 instance=ExtResource("3_hn12h")]
-position = Vector2(0, 180)
+position = Vector2(970, 184)
 
 [node name="Hunter" parent="." unique_id=433468573 instance=ExtResource("5_rka8t")]
 position = Vector2(-433, -165)
 
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=94495466]
-follow_viewport_enabled = true
 
 [node name="Heathbar" parent="CanvasLayer" unique_id=1710637075 instance=ExtResource("6_5hph3")]
-offset_left = -543.0
-offset_top = -295.0
-offset_right = -543.0
-offset_bottom = -295.0
 
 [connection signal="body_entered" from="Log" to="Log" method="_on_body_entered"]

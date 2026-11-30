@@ -5,6 +5,7 @@ const SPEED = 350.0
 const RUN_MULTIPLIER = 1.3
 const JUMP_VELOCITY = -750.0
 @onready var spriteAnimation = $AnimatedSprite2D
+@onready var healthBar = $"../CanvasLayer/Heathbar"
 var health = 5
 var inAir = false
 
@@ -42,5 +43,6 @@ func _physics_process(delta: float) -> void:
 
 func takeDamage():
 	health -= 1
+	healthBar.setHealth(health)
 	if health == 0:
 		print("Dead")

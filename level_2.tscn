@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://dx85c3ir7tfp0" path="res://assets/Underground.png" id="1_jg0dc"]
 [ext_resource type="Script" uid="uid://bi4yqh0fhbsnm" path="res://scripts/portal.gd" id="2_1y8me"]
 [ext_resource type="PackedScene" uid="uid://de5jixxd6xd3e" path="res://player.tscn" id="2_nmjpi"]
+[ext_resource type="PackedScene" uid="uid://d2nahpjn0jcb3" path="res://heathbar.tscn" id="4_1y8me"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nmjpi"]
 size = Vector2(3072.75, 98.25)
@@ -95,5 +96,9 @@ shape = SubResource("RectangleShape2D_0s5r2")
 
 [node name="Player" parent="." unique_id=149479902 instance=ExtResource("2_nmjpi")]
 position = Vector2(989, -221)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=306561567]
+
+[node name="Heathbar" parent="CanvasLayer" unique_id=1904808958 instance=ExtResource("4_1y8me")]
 
 [connection signal="body_entered" from="Log" to="Log" method="_on_body_entered"]
