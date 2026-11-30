@@ -194,8 +194,7 @@ position_smoothing_enabled = true
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=658112563]
 scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_hn12h")
-animation = &"Attack"
-frame_progress = 0.19742577
+animation = &"Run"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=186034071]
 position = Vector2(-1, 0.5)

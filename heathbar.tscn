@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://d2nahpjn0jcb3"]
+
+[ext_resource type="Texture2D" uid="uid://csffmqr1ush2j" path="res://assets/heart.png" id="1_67rda"]
+
+[node name="Heathbar" type="Control" unique_id=1904808958]
+layout_mode = 3
+anchors_preset = 0
+scale = Vector2(2, 2)
+
+[node name="Heart1" type="Sprite2D" parent="." unique_id=824666830]
+texture = ExtResource("1_67rda")
+
+[node name="Heart2" type="Sprite2D" parent="." unique_id=261423088]
+position = Vector2(30, 0)
+texture = ExtResource("1_67rda")
+
+[node name="Heart3" type="Sprite2D" parent="." unique_id=796667227]
+position = Vector2(60, 0)
+texture = ExtResource("1_67rda")
+
+[node name="Heart4" type="Sprite2D" parent="." unique_id=1320558887]
+position = Vector2(90, 0)
+texture = ExtResource("1_67rda")
+
+[node name="Heart5" type="Sprite2D" parent="." unique_id=748539835]
+position = Vector2(120, 0)
+texture = ExtResource("1_67rda")

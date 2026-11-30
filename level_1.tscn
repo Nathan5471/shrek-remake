@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://de5jixxd6xd3e" path="res://player.tscn" id="3_hn12h"]
 [ext_resource type="Script" uid="uid://bi4yqh0fhbsnm" path="res://scripts/portal.gd" id="3_ihfcg"]
 [ext_resource type="PackedScene" uid="uid://x470quop3s2d" path="res://hunter.tscn" id="5_rka8t"]
+[ext_resource type="PackedScene" uid="uid://d2nahpjn0jcb3" path="res://heathbar.tscn" id="6_5hph3"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sik88"]
 size = Vector2(3072.75, 120.5)
@@ -119,5 +120,14 @@ position = Vector2(0, 180)
 
 [node name="Hunter" parent="." unique_id=433468573 instance=ExtResource("5_rka8t")]
 position = Vector2(-433, -165)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=94495466]
+follow_viewport_enabled = true
+
+[node name="Heathbar" parent="CanvasLayer" unique_id=1710637075 instance=ExtResource("6_5hph3")]
+offset_left = -543.0
+offset_top = -295.0
+offset_right = -543.0
+offset_bottom = -295.0
 
 [connection signal="body_entered" from="Log" to="Log" method="_on_body_entered"]
