@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://dogrp64joxniw"]
+
+[ext_resource type="Script" uid="uid://bwv8s0emtawhu" path="res://scripts/end.gd" id="1_egc6y"]
+[ext_resource type="Texture2D" uid="uid://dlvdey5knlqa" path="res://assets/Screen.png" id="1_n735c"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_n735c"]
+bg_color = Color(0.2901961, 0.21960784, 0.12941177, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_egc6y"]
+bg_color = Color(0.2901961, 0.21960784, 0.12941177, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lt2ag"]
+bg_color = Color(0.2901961, 0.21960784, 0.12941177, 1)
+
+[node name="End" type="Node2D" unique_id=1162588457]
+script = ExtResource("1_egc6y")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=412991911]
+texture = ExtResource("1_n735c")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=407044976]
+
+[node name="Button" type="Button" parent="." unique_id=1679348540]
+offset_left = -201.0
+offset_top = 134.0
+offset_right = 201.0
+offset_bottom = 242.0
+theme_override_colors/font_color = Color(0.2901961, 0.34901962, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.5803922, 0.7647059, 0, 1)
+theme_override_colors/font_hover_color = Color(0.5803922, 0.7647059, 0, 1)
+theme_override_font_sizes/font_size = 64
+theme_override_styles/normal = SubResource("StyleBoxFlat_n735c")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_egc6y")
+theme_override_styles/hover = SubResource("StyleBoxFlat_lt2ag")
+text = "PLAY AGAIN"
+
+[node name="Label" type="Label" parent="." unique_id=1595627172]
+offset_left = -180.0
+offset_top = -88.0
+offset_right = 180.0
+offset_bottom = 89.0
+theme_override_colors/font_color = Color(0.2901961, 0.34901962, 0, 1)
+theme_override_colors/font_outline_color = Color(0.2901961, 0.21960784, 0.12941177, 1)
+theme_override_font_sizes/font_size = 30
+text = "Sorry! You lost! You were
+able to kill 000 enemies. 
+Play again to try and kill
+more!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

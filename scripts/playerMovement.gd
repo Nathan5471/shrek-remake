@@ -45,4 +45,6 @@ func takeDamage():
 	health -= 1
 	healthBar.setHealth(health)
 	if health == 0:
-		print("Dead")
+		var endScene = preload("res://end.tscn").instantiate()
+		endScene.setKillCount(10)
+		get_tree().change_scene_to_node(endScene)
