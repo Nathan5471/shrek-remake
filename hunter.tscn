@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://bu76kcfpksdnn" path="res://assets/Hunter Walk.png" id="1_h1phl"]
 [ext_resource type="Texture2D" uid="uid://dhjihq0dk5le" path="res://assets/Hunter Attack.png" id="1_hgowg"]
+[ext_resource type="Script" uid="uid://b656ymp8getdl" path="res://scripts/hunter.gd" id="1_ink7b"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ln42d"]
 atlas = ExtResource("1_hgowg")
@@ -76,13 +77,24 @@ animations = [{
 }],
 "loop": 1,
 "name": &"Move",
-"speed": 5.0
+"speed": 12.0
 }]
 
-[node name="Hunter" type="Node2D" unique_id=924062714]
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hgowg"]
+size = Vector2(61, 99)
+
+[node name="Hunter" type="CharacterBody2D" unique_id=433468573]
+script = ExtResource("1_ink7b")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=464217145]
 scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_ukqli")
-animation = &"Move"
-frame_progress = 0.4819779
+animation = &"Attack"
+frame_progress = 0.3846248
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1976675097]
+position = Vector2(-16.5, 2.5)
+shape = SubResource("RectangleShape2D_hgowg")
+
+[node name="RayCast2D" type="RayCast2D" parent="." unique_id=332162792]
+target_position = Vector2(70, 0)

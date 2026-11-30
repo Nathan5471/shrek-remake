@@ -4,6 +4,7 @@
 [ext_resource type="Texture2D" uid="uid://dghxht7ausehw" path="res://assets/Swamp Background.png" id="1_ihfcg"]
 [ext_resource type="PackedScene" uid="uid://de5jixxd6xd3e" path="res://player.tscn" id="3_hn12h"]
 [ext_resource type="Script" uid="uid://bi4yqh0fhbsnm" path="res://scripts/portal.gd" id="3_ihfcg"]
+[ext_resource type="PackedScene" uid="uid://x470quop3s2d" path="res://hunter.tscn" id="5_rka8t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_sik88"]
 size = Vector2(3072.75, 120.5)
@@ -115,5 +116,8 @@ shape = SubResource("RectangleShape2D_hn12h")
 
 [node name="Player" parent="." unique_id=149479902 instance=ExtResource("3_hn12h")]
 position = Vector2(0, 180)
+
+[node name="Hunter" parent="." unique_id=433468573 instance=ExtResource("5_rka8t")]
+position = Vector2(-433, -165)
 
 [connection signal="body_entered" from="Log" to="Log" method="_on_body_entered"]
