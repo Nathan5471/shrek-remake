@@ -85,6 +85,7 @@ size = Vector2(61, 99)
 
 [node name="Hunter" type="CharacterBody2D" unique_id=433468573]
 script = ExtResource("1_ink7b")
+metadata/hunter = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=464217145]
 scale = Vector2(3, 3)
@@ -95,6 +96,7 @@ frame_progress = 0.3730421
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1976675097]
 position = Vector2(-16.5, 2.5)
 shape = SubResource("RectangleShape2D_hgowg")
+metadata/Hunter = true
 
 [node name="RayCast2D" type="RayCast2D" parent="." unique_id=332162792]
 target_position = Vector2(70, 0)
