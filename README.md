@@ -1,10 +1,10 @@
 # Shrek Remake
 
-This is a pretty simple game where you play as Shrek! Your goal is to take on and defeat all of the villagers and collect all of the coins. There are two different scenes, the first one you land in is Shrek's Swamp. There is a secret passage way for you to get the underground level with some cool rocks.
+This is a pretty simple game where you play as Shrek! Your goal is to take on and defeat all of the villagers. There are two different scenes, the first one you land in is Shrek's Swamp. There is a secret passage way for you to get the underground level with some cool rocks.
 
 ## How to Play
 
-It's pretty simple, you can move with WASD or the arrow keys. You can attack the hunters by pressing e if they are in front of you. You need to collect all of the coins from both levels. There is a secret way to get to the second level, try exploring the map to find it! You can play the game at ADD THE LINK HERE
+It's pretty simple, you can move with WASD or the arrow keys. You can attack the hunters by pressing e if they are in front of you. There is a secret way to get to the second level, try exploring the map to find it! You can play the game at ADD THE LINK HERE
 
 ## Features
 

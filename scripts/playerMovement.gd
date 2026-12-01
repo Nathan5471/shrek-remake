@@ -38,10 +38,10 @@ func _physics_process(delta: float) -> void:
 		if direction:
 			if direction > 0:
 				spriteAnimation.flip_h = false
-				rayCast.target_position.x = 75.0
+				rayCast.target_position.x = 90.0
 			else:
 				spriteAnimation.flip_h = true
-				rayCast.target_position.x = -75.0
+				rayCast.target_position.x = -90.0
 			if not inAir:
 				if runMultiplier == 1:
 					spriteAnimation.play("Move")
